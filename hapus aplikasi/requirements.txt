@@ -1,0 +1,23 @@
+# Linux App Uninstaller - Requirements
+# No external Python packages required!
+# Uses only standard library modules
+
+# Python 3.x built-in modules used:
+# - tkinter (from python3-tk system package)
+# - threading
+# - subprocess
+# - os
+# - glob
+# - shutil
+# - dataclasses
+
+# System Requirements:
+# - Python 3.6+
+# - python3-tk (Debian/Ubuntu: apt install python3-tk)
+# - apt package manager
+# - dpkg package manager
+# - sudo access
+
+# Optional:
+# - bleachbit (for advanced system cleaning)
+
